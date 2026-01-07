@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Telegram session files
+*.session
+*.session-journal
+
+# Environment variables
+.env
+
+# Downloads (opzionale - rimuovi se vuoi tracciare le cartelle)
+downloads/
+stagione_*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
